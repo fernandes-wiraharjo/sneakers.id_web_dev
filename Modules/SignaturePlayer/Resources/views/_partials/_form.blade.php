@@ -83,13 +83,6 @@
                         }
                     }
                 },
-                'signature_description': {
-                    validators: {
-                        notEmpty: {
-                            message: 'Description is required'
-                        }
-                    }
-                },
             },
 
             plugins: {

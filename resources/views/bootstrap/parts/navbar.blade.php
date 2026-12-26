@@ -360,6 +360,17 @@
             });
         });
 
+        // Navigate to full search results on Enter key
+        globalSearch.on('keydown', function(e) {
+            if (e.key === 'Enter') {
+                e.preventDefault();
+                const searchQuery = $(this).val().trim();
+                if (searchQuery.length > 0) {
+                    window.location.href = '/search-result/' + encodeURIComponent(searchQuery);
+                }
+            }
+        });
+
         // Search input handler - AJAX search
         globalSearch.on('input', function() {
             const searchQuery = $(this).val().trim();
